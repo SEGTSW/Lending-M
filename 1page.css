@@ -1,0 +1,116 @@
+/* ===== HERO SECTION (like screenshot) ===== */
+
+.page {
+    background: #0b0b0b;
+
+}
+
+/* hero background */
+.hero {
+    padding: 90px 0 60px;
+    background:
+            radial-gradient(900px 500px at 65% 35%, rgba(255,255,255,0.06), transparent 65%),
+            radial-gradient(700px 380px at 20% 30%, rgba(255,255,255,0.05), transparent 60%),
+            #0b0b0b;
+}
+
+
+.hero__inner {
+    width: min(1200px, 100%);
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+
+
+/* grid */
+.hero__grid {
+    margin-top: 70px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.hero__title {
+    color: #fff;
+    font-size: clamp(44px, 5.5vw, 78px);
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 1.05;
+}
+
+.hero__subtitle {
+    margin-top: 28px;
+    color: rgba(255,255,255,0.9);
+    font-size: 26px;
+    line-height: 1.25;
+    font-weight: 600;
+    max-width: 700px;
+}
+
+/* right note */
+.hero__note {
+    margin-top: 140px; /* щоб було як на скріні нижче */
+    color: rgba(255,255,255,0.85);
+    font-size: 18px;
+    line-height: 1.35;
+    max-width: 340px;
+    justify-self: end;
+}
+
+/* avatars */
+.hero__people {
+    margin-top: 40px;
+}
+
+.avatars {
+    display: flex;
+    align-items: center;
+}
+
+.avatars img,
+.avatars__more {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.25);
+    background: rgba(255,255,255,0.08);
+    object-fit: cover;
+    display: block;
+    margin-left: -12px;
+}
+
+.avatars img:first-child {
+    margin-left: 0;
+}
+
+.avatars__more {
+    display: grid;
+    place-items: center;
+    color: rgba(255,255,255,0.8);
+    font-weight: 700;
+    font-size: 18px;
+}
+
+/* bottom line */
+.hero__line {
+    margin-top: 80px;
+    height: 1px;
+    background: rgba(255,255,255,0.07);
+}
+
+/* responsive */
+@media (max-width: 900px) {
+    .hero__inner { padding: 0 18px; }
+    .hero__grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    .hero__note {
+        margin-top: 0;
+        justify-self: start;
+    }
+    .hero { padding: 50px 0 40px; }
+    .hero__subtitle { font-size: 20px; }
+}

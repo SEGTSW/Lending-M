@@ -1,0 +1,46 @@
+/* ===== ABOUT SECTION ===== */
+
+.about {
+    position: relative;
+    padding: 140px 0;
+    background:
+            radial-gradient(900px 500px at 50% 40%, rgba(255,255,255,0.06), transparent 70%),
+            #0b0b0b;
+    overflow: hidden;
+}
+
+/* велике лого на фоні */
+.about::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./images/logo-outline.png") center / 700px no-repeat;
+    opacity: 0.08;
+    pointer-events: none;
+}
+
+.about__inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 32px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.about__title {
+    color: #fff;
+    font-size: clamp(36px, 4vw, 56px);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.about__text {
+    margin-top: 28px;
+    color: rgba(255,255,255,0.9);
+    font-size: 22px;
+    line-height: 1.45;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}

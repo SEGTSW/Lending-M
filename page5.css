@@ -1,0 +1,109 @@
+/* ===== REVIEWS SECTION ===== */
+.reviews {
+    background:
+            radial-gradient(900px 500px at 50% 40%, rgba(255,255,255,0.06), transparent 70%),
+            #0b0b0b;
+    padding: 90px 0 120px;
+}
+
+.reviews__inner {
+    width: min(1280px, 100%);
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.reviews__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+}
+
+/* card */
+.review-card {
+    position: relative;
+    min-height: 540px;
+    padding: 44px 34px 28px;
+    border-radius: 22px;
+
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 20px 70px rgba(0,0,0,0.6);
+
+    overflow: hidden;
+}
+
+/* light diagonal overlay like screenshot */
+.review-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.08), transparent 45%);
+    opacity: 0.35;
+    pointer-events: none;
+}
+
+.review-card__quote {
+    position: relative;
+    z-index: 1;
+    font-size: 92px;
+    line-height: 1;
+    color: rgba(255,255,255,0.22);
+    margin-bottom: 16px;
+}
+
+.review-card__text {
+    position: relative;
+    z-index: 1;
+    color: rgba(255,255,255,0.78);
+    font-size: 20px;
+    line-height: 1.45;
+    max-width: 360px;
+}
+
+/* footer pinned to bottom */
+.review-card__footer {
+    position: absolute;
+    left: 34px;
+    right: 34px;
+    bottom: 28px;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    z-index: 1;
+}
+
+.review-card__avatar {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    border: 2px solid rgba(255,255,255,0.22);
+    background-color: rgba(255,255,255,0.06);
+}
+
+.review-card__name {
+    color: #fff;
+    font-weight: 700;
+    font-size: 22px;
+}
+
+/* responsive */
+@media (max-width: 1100px) {
+    .reviews__grid {
+        grid-template-columns: 1fr;
+    }
+    .review-card {
+        min-height: 420px;
+    }
+    .review-card__text {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 900px) {
+    .reviews__inner { padding: 0 18px; }
+    .reviews { padding: 60px 0 80px; }
+}
